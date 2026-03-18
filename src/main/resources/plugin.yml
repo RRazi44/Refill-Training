@@ -2,3 +2,10 @@ name: Refill
 version: 1.0
 author: Razi
 main: fr.razi.refill.Main
+commands:
+  startrefill:
+    description: Start the refill training
+    permission: startrefill.use
+  setspawn:
+    description: Change the place where the player is tp
+    permission: setspawn.use
